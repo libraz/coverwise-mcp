@@ -212,7 +212,7 @@ Or, if you've cloned the repo locally, run `mcp/server.mjs` directly after insta
 
 ## About coverwise
 
-The engine underneath is [**coverwise**](https://github.com/libraz/coverwise) v1.5 — a WASM-first C++17 combinatorial test engine with a pure TypeScript fallback, supporting arbitrary t-wise strength, a full constraint solver, validated generation options, negative tests, mixed-strength sub-models, boundary values, and equivalence classes. This plugin is a thin shell that exposes its JS API to Claude Code.
+The engine underneath is [**coverwise**](https://github.com/libraz/coverwise) v1.6 — a WASM-first C++17 combinatorial test engine with a pure TypeScript fallback, supporting arbitrary t-wise strength, a full constraint solver, validated generation options, negative tests, mixed-strength sub-models, boundary values, and equivalence classes. This plugin is a thin shell that exposes its JS API to Claude Code.
 
 ## License
 

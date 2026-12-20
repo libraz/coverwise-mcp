@@ -212,7 +212,7 @@ npx -y github:libraz/coverwise-mcp uninstall
 
 ## coverwise について
 
-裏側のエンジンは [**coverwise**](https://github.com/libraz/coverwise) v1.5 — WASM ファーストの C++17 組合せテストエンジン(Pure TypeScript フォールバックあり)で、任意の t-wise 強度、完全な制約ソルバー、生成オプション検証、ネガティブテスト、混合強度サブモデル、境界値、同値クラスをサポートします。本プラグインはその JS API を Claude Code に公開する薄い殻です。
+裏側のエンジンは [**coverwise**](https://github.com/libraz/coverwise) v1.6 — WASM ファーストの C++17 組合せテストエンジン(Pure TypeScript フォールバックあり)で、任意の t-wise 強度、完全な制約ソルバー、生成オプション検証、ネガティブテスト、混合強度サブモデル、境界値、同値クラスをサポートします。本プラグインはその JS API を Claude Code に公開する薄い殻です。
 
 ## ライセンス
 
